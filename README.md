@@ -1,8 +1,9 @@
 
-## title: Interactive Responsive Image Slider
-### author: Pranav Gupta
-#### date: 2025-09-10
-
+## Title: Interactive Responsive Image Slider
+### Author: Pranav Gupta
+#### Date: 2025-09-10
+---
+## live demo: https://zero9179.github.io/image-Slider/
 ---
 
 # Interactive Responsive Image Slider
