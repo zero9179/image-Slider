@@ -1,11 +1,8 @@
----
-title: Interactive Responsive Image Slider
-author: Pranav Gupta
-date: 2025-09-10
-description: >
-  A modern, responsive, and interactive image slider built with HTML, Tailwind CSS, and JavaScript.
-  Features include auto-slide, hover pause, next/previous buttons, and clickable indicators.
-tags: [HTML, Tailwind CSS, JavaScript, Image Slider, Responsive UI]
+
+## title: Interactive Responsive Image Slider
+### author: Pranav Gupta
+#### date: 2025-09-10
+
 ---
 
 # Interactive Responsive Image Slider
@@ -36,16 +33,15 @@ A modern, responsive, and interactive image slider built with **HTML**, **Tailwi
 ## 📂 File Structure
 
 project-root/
-│
-├─ index.html # Main HTML file
-├─ script.js # JavaScript slider logic
-├─ style.css # Optional custom CSS
-├─ images/ # Folder containing slider images
-│ ├─ download.jpg
-│ ├─ download (1).jpg
-│ ├─ download (2).jpg
-│ └─ download (3).jpg
-└─ README.md # This file
+├── index.html # Main HTML file
+├── script.js # JavaScript slider logic
+├── style.css # Optional custom CSS
+├── images/ # Folder containing slider images
+│ ├── download.jpg
+│ ├── download (1).jpg
+│ ├── download (2).jpg
+│ └── download (3).jpg
+└── README.md # This file
 
 
 ---
@@ -69,7 +65,7 @@ project-root/
 
 ## ✨ Screenshots
 
-![Slider Screenshot](./images/download (1).jpg)  
+![Slider Screenshot](./images/slider.png)  
 
 ---
 
